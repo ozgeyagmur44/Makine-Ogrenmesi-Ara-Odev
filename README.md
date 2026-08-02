@@ -1,1 +1,0 @@
-# Makine-Ogrenmesi-Ara-Odev
